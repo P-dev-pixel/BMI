@@ -1,0 +1,47 @@
+.input{
+  border-radius: 10px;
+  padding-left: 10px;
+  margin: 10px;
+  height: 30px;
+  width: 200px;
+  border: 0px;
+  outline: 0px;
+}
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(132deg, rgba(163, 204, 14, 0.803), rgb(255, 0, 153));
+}
+#input-field{
+  background-color: antiquewhite;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 470px;
+  max-width: 500px;
+  height: 300px;
+  border-radius: 20px;
+  box-shadow: 10px 10px 8px 10px rgba(0 0 0 0.2);
+  align-items: center;
+}
+#input-field button{
+  height: 50px;
+  width: 80px;
+  border-radius: 15px;
+  outline: 0cm;
+  border: 0ch;
+  background: linear-gradient(132deg, rgba(0, 0, 255, 0.803), red);
+  color: aliceblue;
+  align-items: center;
+  cursor: pointer;
+}
+#result h1{
+  text-align: center;
+  background-color: azure;
+  width: 150px;
+  border-radius: 10px;
+  display: none;
+}
